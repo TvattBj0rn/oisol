@@ -75,7 +75,7 @@ class StockpileEditRolesModal(discord.ui.Modal, title='Edit interface roles'):
             cursor = conn.cursor()
             cursor.execute(
                 'DELETE FROM GroupsInterfacesAccess WHERE GroupId == ? AND ChannelId == ? AND MessageId == ?',
-                (interaction.guild_id, interaction.channel_id, interaction.message.id),
+                (self.__main_interaction.guild_id, self.__main_interaction.channel_id, self.__main_interaction.message.id),
             )
             cursor.executemany(
                 'INSERT INTO GroupsInterfacesAccess (GroupId, ChannelId, MessageId, DiscordId, DiscordIdType, Level) VALUES (?, ?, ?, ?, ?, ?)',
