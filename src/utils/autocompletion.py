@@ -1050,6 +1050,21 @@ STRUCTURES_DATA = [
 		'table': WikiTables.STRUCTURES.value,
 	},
 	{
+		'name': 'ISG Overwatch Garrison (Tier 1)',
+		'keywords': 'isgoverwatchgarrisongarrisont1tier1',
+		'table': WikiTables.STRUCTURES.value,
+	},
+	{
+		'name': 'ISG Overwatch Garrison (Tier 2)',
+		'keywords': 'isgoverwatchgarrisongarrisont2tier2',
+		'table': WikiTables.STRUCTURES.value,
+	},
+	{
+		'name': 'ISG Overwatch Garrison (Tier 3)',
+		'keywords': 'isgoverwatchgarrisongarrisont3tier3',
+		'table': WikiTables.STRUCTURES.value,
+	},
+	{
 		'name': 'Safe House (Tier 1)',
 		'keywords': 'safehouset1tier1',
 		'table': WikiTables.STRUCTURES.value,
@@ -1826,6 +1841,21 @@ ITEMDATA_DATA = [
 		'table': WikiTables.ITEM_DATA.value,
 	},
 	{
+		'name': 'Manticore Mortar',
+		'keywords': 'manticoremortar',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': 'Bolt of Zeus',
+		'keywords': 'boltofzeus',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': 'The P-A-C “Bastard” Burst Launcher',
+		'keywords': 'bastardburstlauncher',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
 		'name': "Crow's Foot Mine",
 		'keywords': "crow'sfootmineinfantry",
 		'table': WikiTables.ITEM_DATA.value,
@@ -1878,6 +1908,16 @@ ITEMDATA_DATA = [
 	{
 		'name': 'Fabri Rucksack',
 		'keywords': 'fabrirucksackuniform',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': 'Medicus Apron',
+		'keywords': 'medicusapromamouredarmoredmedicuniform',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': "Physic's Cuirass",
+		'keywords': 'physiccuirassamouredarmoredmedicuniform',
 		'table': WikiTables.ITEM_DATA.value,
 	},
 	{
@@ -2366,11 +2406,6 @@ ITEMDATA_DATA = [
 		'table': WikiTables.ITEM_DATA.value,
 	},
 	{
-		'name': 'Liaison Transmitter',
-		'keywords': 'liaisontransmitterradio',
-		'table': WikiTables.ITEM_DATA.value,
-	},
-	{
 		'name': "Lodesman's Lorica",
 		'keywords': 'lodesmanloricapilotuniformcolonial',
 		'table': WikiTables.ITEM_DATA.value,
@@ -2582,7 +2617,7 @@ VEHICLES_DATA = [
 		'table': WikiTables.VEHICLES.value,
 	},
 	{
-		'name': 'AA-2 Battering Ram',
+		'name': 'AA-2 “Battering Ram”',
 		'keywords': 'batteringramfat',
 		'table': WikiTables.VEHICLES.value,
 	},
@@ -2689,6 +2724,11 @@ VEHICLES_DATA = [
 	{
 		'name': 'BMS - Packmule Flatbed',
 		'keywords': 'flatbed',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'BMS - Stone Camel',
+		'keywords': 'concretetruckstonecamel',
 		'table': WikiTables.VEHICLES.value,
 	},
 	{
@@ -2877,6 +2917,11 @@ VEHICLES_DATA = [
 		'table': WikiTables.VEHICLES.value,
 	},
 	{
+		'name': 'Flood Veilcleave Mk. X',
+		'keywords': 'floodveilcleavespaa',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
 		'name': 'G40 “Sagittarii”',
 		'keywords': 'sagittariifmg',
 		'table': WikiTables.VEHICLES.value,
@@ -2997,6 +3042,11 @@ VEHICLES_DATA = [
 		'table': WikiTables.VEHICLES.value,
 	},
 	{
+		'name': 'Lance-50 “Lampades”',
+		'keywords': 'lancelampadesspaa',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
 		'name': 'MacConmara Shorerunner',
 		'keywords': 'macconmarashorerunnerlandingship',
 		'table': WikiTables.VEHICLES.value,
@@ -3009,6 +3059,36 @@ VEHICLES_DATA = [
 	{
 		'name': 'Nakki',
 		'keywords': 'nakkisubmarine',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Hodari',
+		'keywords': 'hodarilightsubmarine',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'AF-e “Palaemon”',
+		'keywords': 'palaemonlightsubmarine',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Rinnspeir Reefward Patrol Boat',
+		'keywords': 'rinnspeirreefwardpatrolboatsonar',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Type F - “Abyss Trawler”',
+		'keywords': 'abysstrawlerpatrolboatsonar',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Faden & Co. Augur Relay Bike',
+		'keywords': 'faden&coaugurrelaybikehalftrackmotorcycle',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Kb-12 “Oracle”',
+		'keywords': 'oraclehalftrackmotorcycle',
 		'table': WikiTables.VEHICLES.value,
 	},
 	{
@@ -3305,6 +3385,16 @@ VEHICLES_DATA = [
 	{
 		'name': 'A51 Venti “Daedalus”',
 		'keywords': 'ventidaedalusscoutairplaneaircraftcolonial',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Tulka S2 Wyvern',
+		'keywords': 'tulkawyverndbdivebomber',
+		'table': WikiTables.VEHICLES.value,
+	},
+	{
+		'name': 'Daimon eO-1 “Siren”',
+		'keywords': 'daimonsirentorpedobomber',
 		'table': WikiTables.VEHICLES.value,
 	},
 	# Aircraft carrier
