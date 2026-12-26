@@ -1846,6 +1846,31 @@ ITEMDATA_DATA = [
 		'table': WikiTables.ITEM_DATA.value,
 	},
 	{
+		'name': 'White Ember Bomblet',
+		'keywords': 'whiteemberbombletantitankmortarshell',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': 'White Arrow',
+		'keywords': 'whiteashrpgarrowammo',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': '921 Ogre Rocket',
+		'keywords': 'ogrerocketantiairrocket',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': 'Cloud Tooth Rocket',
+		'keywords': 'cloudtoothrocketairtosurface',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
+		'name': 'Model-8 “Kappa”',
+		'keywords': 'model8kappadepthcharge',
+		'table': WikiTables.ITEM_DATA.value,
+	},
+	{
 		'name': 'Bolt of Zeus',
 		'keywords': 'boltofzeus',
 		'table': WikiTables.ITEM_DATA.value,
